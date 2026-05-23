@@ -1,4 +1,4 @@
-const backend_url="https://quick-commerce-gules.vercel.app";
+const backend_url="https://quick-commerce-app-y43o.onrender.com";
 
 const token=localStorage.getItem("token");
 
