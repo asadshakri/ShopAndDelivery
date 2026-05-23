@@ -24,7 +24,7 @@ const request = {
         customer_phone: customerPhone
     },
     order_meta: {
-        "return_url": `${process.env.PROTOCOL}://${process.env.HOST}:${process.env.PORT}/payment-status/${paymentId}`,
+        "return_url": `https://${process.env.HOST}/payment-status/${paymentId}`,
       //  payment_methods: "cc,dc,upi"
     },
 
