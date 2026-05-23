@@ -9,9 +9,9 @@ const authenticate=async(req,res,next)=>{
    if(!token)
    {
     res.status(401).send(`<h1>Not authorized! Please login to access this page</h1>
-        <a href='https://quick-commerce-gules.vercel.app/admin'>Login for Admin</a>
+        <a href='https://quick-commerce-app-y43o.onrender.com/admin'>Login for Admin</a>
         <br>
-        <a href='https://quick-commerce-gules.vercel.app/'>Login for User</a>`);
+        <a href='https://quick-commerce-app-y43o.onrender.com/'>Login for User</a>`);
    }
 
         const user=jwt.verify(token,`${process.env.TOKEN}`);
