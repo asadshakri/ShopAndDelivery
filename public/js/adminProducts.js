@@ -1,6 +1,6 @@
 
 
-const backendUrl="https://quick-commerce-gules.vercel.app";
+const backendUrl="https://quick-commerce-app-y43o.onrender.com";
 
 
 const socket = io(backendUrl, {
