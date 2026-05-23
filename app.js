@@ -10,7 +10,7 @@ const socketIO=require("./socket.io");
 // server
 const server=http.createServer(app);
 
-
+app.use(cors());
 
 const userRouter=require("./Routes/userRouter");
 const messageRouter=require("./Routes/messageRouter");
@@ -22,7 +22,7 @@ require("./models/user")
 const adminRouter=require("./Routes/adminRouter");
 
 const cookieParser = require("cookie-parser");
-app.use(cors());
+
 
 app.use(cookieParser());
 app.use(express.json());
