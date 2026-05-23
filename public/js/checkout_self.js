@@ -5,7 +5,7 @@ document.getElementById("renderBtn").addEventListener("click", async() => {
     try{
         const token=localStorage.getItem("token");
         const orderId=localStorage.getItem("orderId");
-      const response=await axios.post("https://quick-commerce-gules.vercel.app/pay",{orderId},{ headers:{ "Authorization": token } })
+      const response=await axios.post("https://quick-commerce-app-y43o.onrender.com/pay",{orderId},{ headers:{ "Authorization": token } })
       const paymentSessionId=response.data.paymentSessionId;
        console.log(paymentSessionId);
     let checkoutOptions = {
@@ -21,12 +21,12 @@ catch(err)
 }
 });
 
-window.opener.postMessage("READY", "https://quick-commerce-gules.vercel.app");
+window.opener.postMessage("READY", "https://quick-commerce-app-y43o.onrender.com");
 
 window.addEventListener("message", (event) => {
   console.log("Message received from:", event.origin);
 
-  if (event.origin === "https://quick-commerce-gules.vercel.app") {
+  if (event.origin === "https://quick-commerce-app-y43o.onrender.com") {
     localStorage.setItem("token", event.data.token);
     localStorage.setItem("orderId", event.data.orderId);
    
